@@ -1,5 +1,21 @@
 # Changelog
 
+## [7.0.0](https://github.com/JeremyRH/storybook-addon-code-editor/compare/v6.2.0...v7.0.0) (2026-12-04)
+
+
+### ⚠ BREAKING CHANGES
+
+* Storybook 10 is no longer supported. Use 6.x with Storybook 10.
+
+### Features
+
+* support Storybook 11 ([a3b5ef2](https://github.com/JeremyRH/storybook-addon-code-editor/commit/a3b5ef246ff686cd250251b05101cd54d683e577))
+
+
+### Bug Fixes
+
+* update storybook dependencies to stable versions ([d65a235](https://github.com/JeremyRH/storybook-addon-code-editor/commit/d65a23529ca7ea46b184657076a2240e3c00733f))
+
 ## [6.2.0](https://github.com/JeremyRH/storybook-addon-code-editor/compare/v6.1.4...v6.2.0) (2026-07-28)
 
 
